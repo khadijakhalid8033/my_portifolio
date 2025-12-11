@@ -1,0 +1,35 @@
+/* --- Contact Cards Motion & Hover --- */
+.contact-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    animation: floatUpDown 4s ease-in-out infinite;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 40px rgba(2,10,40,0.6);
+}
+
+/* Icon subtle motion */
+.contact-card i {
+    transition: transform 0.4s ease;
+}
+
+.contact-card:hover i {
+    transform: translateY(-4px) rotate(-5deg);
+}
+
+/* Social icons motion */
+.social-icon {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-4px) scale(1.1);
+    box-shadow: 0 8px 30px rgba(3,7,18,0.6);
+}
+
+/* Floating animation keyframes */
+@keyframes floatUpDown {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}

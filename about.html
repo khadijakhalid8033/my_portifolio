@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Khadija Khalid — About</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="side.css">
+  <link rel="stylesheet" href="resume.css">
+</head>
+<body class="about-page">
+  <header id="main-header" class="header header--vertical-left">
+    <div class="logo"><span class="logo-text">KK</span></div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link active">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="sect about-sect" data-section="about">
+      <div class="container about-grid">
+        <div class="about-main" data-aos="fade-right">
+          <h2>About Me</h2>
+          <p>
+            I'm a Computer Engineering student focused on AI and Web. I love building production-ready web apps,
+            ML projects, and delightful user experiences.
+          </p>
+
+          <div class="about-actions">
+            <a href="resume.html" target="_blank" class="card-link" aria-label="Open Resume">
+              <div class="card" data-aos="zoom-in">
+                <i class="fa-solid fa-file-lines fa-2x"></i>
+                <div class="card-text">Resume</div>
+              </div>
+            </a>
+
+            <a href="https://github.com/khadijakhalid8033" target="_blank" class="card-link" aria-label="Open GitHub">
+              <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-brands fa-github fa-2x"></i>
+                <div class="card-text">GitHub</div>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com/in/khadija-khalid-2645a627b" target="_blank" class="card-link" aria-label="Open LinkedIn">
+              <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-brands fa-linkedin fa-2x"></i>
+                <div class="card-text">LinkedIn</div>
+              </div>
+            </a>
+          </div>
+
+          <h3 class="mt">A quick video — me at work</h3>
+          <div class="video-wrap" data-aos="flip-up">
+            <video controls playsinline width="640" height="360" class="work-video">
+              <source src="me.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+
+        <aside class="about-aside" data-aos="fade-left">
+          <aside class="about-aside" data-aos="fade-left">
+          <svg viewBox="0 0 300 300" class="animated-svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#6EE7B7"/>
+                <stop offset="1" stop-color="#3B82F6"/>
+              </linearGradient>
+              <clipPath id="circle-clip">
+                <circle cx="150" cy="150" r="80"/>
+              </clipPath>
+            </defs>
+
+            <!-- Circle with gradient -->
+            <circle class="svg-circle" cx="150" cy="150" r="80" fill="url(#g1)" opacity="0.9"/>
+
+            <!-- Decorative lines -->
+            <g class="svg-lines" transform="translate(150,150)">
+              <rect x="-4" y="-60" width="8" height="35" rx="3"></rect>
+              <rect x="-4" y="25" width="8" height="35" rx="3"></rect>
+              <rect x="-60" y="-4" width="35" height="8" rx="3"></rect>
+              <rect x="25" y="-4" width="35" height="8" rx="3"></rect>
+            </g>
+
+            <!-- Image inside the circle -->
+            <image 
+                href="image.png" 
+                x="70" y="70" 
+                width="160" height="160" 
+                clip-path="url(#circle-clip)" 
+                preserveAspectRatio="xMidYMid slice">
+            </image>
+
+          </svg>
+        </aside>
+
+          <p class="svg-note">Click any card to open —> resume, GitHub or LinkedIn.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>&copy; <span id="year"></span> Khadija Khalid.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
